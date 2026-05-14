@@ -1,0 +1,5 @@
+Data downloaded from https://ephtracking.cdc.gov/download
+PM2.5 data from https://data.cdc.gov/Environmental-Health-Toxicology/Daily-Census-Tract-Level-PM2-5-Concentrations-2016/96sd-hxdt
+ pre-aggregated to calculate annual average by census tract for year 2019
+O3 data from https://data.cdc.gov/Environmental-Health-Toxicology/Daily-Census-Tract-Level-Ozone-Concentrations-2016/hf2a-3ebq
+ daily data by census tract for year 2019

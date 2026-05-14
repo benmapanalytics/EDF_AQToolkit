@@ -1,0 +1,18 @@
+This folder contains .R files used to preprocess population and exposure
+datasets for input into BenMAP. Descriptions are as follows:
+
+0.BenMAP_tracts_popgrid.R
+- downloads data directly from US Census bureau aggregated to census tract
+  combine all state information into single file
+
+1.Aggregate_popgrid_by_age.R
+- aggregate population file into several age groups and prepare for input 
+  into BenMAP using BenMAP database format
+
+2.Process_EPHT_data.R
+- prepare CDC EPHT PM2.5 and O3 datasets for input into BenMAP
+- PM2.5 is downloaded as 2020 annual average from CDC EPHT
+- O3 is downloaded as 2020 daily data and average Apr-Oct exposure is calculated
+
+3.Process_TROPOMI_NO2_data.R
+- calculate annual average NO2 levels and prepare for input into BenMAP

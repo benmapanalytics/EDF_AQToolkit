@@ -1,0 +1,6 @@
+These shapefiles contain 2020 census tract boundaries exported from
+BenMAP grid definitions. These 'ROW' variable consist of state and
+county fips values (e.g. 01101 = state 01, county 101) while the
+'COLUMN' variable contains additional information for identifying
+census tracts. Combining ROW and COLUMN defines the census tract
+GEOID.

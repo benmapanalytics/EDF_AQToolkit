@@ -1,0 +1,8 @@
+POPULATIONDATASETS.csv and POPULATIONENTRIES.csv are created using the 
+R processing scripts '0.BenMAP_tracts_popgrid.R' and 
+'1.Aggregate_popgrid_by_age.R', which first download detailed 2020 census
+information for each census tract, combine the data from across states,
+and then aggregate the tract data into BenMAP defined age groups.
+The 'BENMAPDB' folder contains BenMAP database indices for different 
+demographic characteristics that are used when aggregating across 
+different subgroups.
